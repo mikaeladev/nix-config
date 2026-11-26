@@ -64,8 +64,8 @@ in
     enable = true;
     gpu.nvidia = {
       enable = true;
-      version = "610.57.04";
-      sha256 = "sha256-suk1xmuDuwDAyFe8jg7g/VLekoa0DJzB7sKafOfrEW0=";
+      version = "620.73.04";
+      sha256 = "sha256-tfLi1dqENbMlOTBAFbib9+si/grsjNaQW3puip+bjxs=";
     };
   };
 
