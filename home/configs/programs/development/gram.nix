@@ -172,9 +172,6 @@ in
       rasi
       scheme
       scss
-      tombi
-      toml
-      xml
       yuck
 
       # themes
