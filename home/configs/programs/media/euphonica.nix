@@ -1,0 +1,5 @@
+{
+  programs.euphonica = {
+    enable = true;
+  };
+}

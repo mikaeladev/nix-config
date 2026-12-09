@@ -53,8 +53,10 @@ in
   programs = {
     spicetify.enable = mkForce false; # conflicts with above
 
+    euphonica.package = wrapVulkan pkgs.euphonica;
     gram.package = wrapVulkan pkgs.gram;
     krita.package = wrapVulkan pkgs.krita;
+    picard.package = wrapVulkan pkgs.picard;
     prismlauncher.package = wrapVulkan pkgs.prismlauncher;
     vesktop.package = wrapVulkan pkgs.vesktop;
     zed-editor.package = wrapVulkan pkgs.zed-editor;

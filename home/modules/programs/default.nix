@@ -1,1 +1,7 @@
-{ imports = [ ./krita.nix ]; }
+{
+  imports = [
+    ./euphonica.nix
+    ./krita.nix
+    ./picard.nix
+  ];
+}

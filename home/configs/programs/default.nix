@@ -4,6 +4,7 @@
     ./gaming
     ./graphics
     ./internet
+    ./media
     ./terminal
     ./utility
   ];

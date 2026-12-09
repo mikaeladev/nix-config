@@ -1,0 +1,5 @@
+{
+  programs.picard = {
+    enable = true;
+  };
+}
