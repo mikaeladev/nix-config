@@ -131,6 +131,12 @@ in
       };
 
       languages = {
+        Meson = {
+          language_servers = [
+            "mesonlsp"
+            "!muon"
+          ];
+        };
         Nix = {
           language_servers = [
             "nixd"
@@ -167,6 +173,7 @@ in
       ini
       log
       make
+      meson
       neocmake
       qml
       rasi
@@ -185,6 +192,7 @@ in
 
       # language servers
       bash-language-server
+      mesonlsp
       nixd
       package-version-server
       shellcheck
