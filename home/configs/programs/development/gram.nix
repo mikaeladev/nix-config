@@ -155,6 +155,10 @@ in
       };
 
       lsp = {
+        lemminx.binary = {
+          path = getExe pkgs.lemminx;
+          arguments = [ ];
+        };
         rust-analyzer.binary = {
           path = getExe pkgs.rust-analyzer;
           arguments = [ ];
